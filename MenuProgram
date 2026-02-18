@@ -1,0 +1,53 @@
+import java.util.Scanner;
+public class MenuProg {
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        int choice;
+        do {
+            System.out.println("----Menu----");
+            System.out.println("1. Sum of two numbers");
+            System.out.println("2. Reverse a number");
+            System.out.println("3. Count digits");
+            System.out.println("4.Exit");
+            System.out.println("Enter your choice: ");
+            choice = sc.nextInt();
+            switch (choice) {
+                case 1:
+                    int a = sc.nextInt();
+                    int b = sc.nextInt();
+                    System.out.println("Sum of two digits: " + (a + b));
+                    break;
+                case 2:
+
+                    int num = sc.nextInt();
+                    int reverse = 0;
+                    while (num != 0) {
+                        int digit = num % 10;
+                        reverse = reverse * 10 + digit;
+                        num = num / 10;
+                    }
+                    System.out.println(reverse);
+                    break;
+                case 3:
+
+                    int nu = sc.nextInt();
+                    int count = 0;
+                    while (nu != 0) {
+                        count++;
+                        nu = nu / 10;
+                    }
+                    System.out.println(count);
+                    break;
+                case 4:
+                    System.out.println("Exit");
+                    break;
+                default:
+                    System.out.println("Invalid choice");
+            }
+
+            }while(choice != 5);
+
+
+
+        }
+    }
